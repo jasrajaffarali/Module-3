@@ -20,7 +20,8 @@ print("Sum of List Items:", total)
 ```
 
 ## Output
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8dfab132-1a59-44ec-b1c4-ec2f3d29d464" />
+<img width="1261" height="677" alt="{600BE00C-4631-408F-BF28-12F6F6E781EF}" src="https://github.com/user-attachments/assets/4cdccaf6-6e02-4c15-9119-5b3a7738a9f3" />
+
 
 
 ## Result
